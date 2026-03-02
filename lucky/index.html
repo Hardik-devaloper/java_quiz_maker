@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Create, Test & Compete</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- User Info Bar (hidden by default) -->
+    <div class="user-info-bar" id="userInfoBar" style="display: none;">
+        <div class="welcome-message">
+            <i class="fas fa-user-circle"></i>
+            <span id="welcomeUser">Welcome, Guest!</span>
+        </div>
+        <div class="logout-btn" onclick="logout()">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">QuizMaster</div>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Quizzes</a>
+                <a href="#">Categories</a>
+                <a href="#">Leaderboard</a>
+            </div>
+            <div class="header-actions" id="authButtons">
+                <button class="btn-outline" onclick="window.location.href='login.html'">Log in</button>
+                <button class="btn-primary" onclick="window.location.href='register.html'">Sign up</button>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Welcome to QuizMaster</h1>
+            <p>Create engaging quizzes, test your knowledge, and compete with others. The ultimate platform for learning and fun!</p>
+            <div class="hero-buttons">
+                <button class="btn-primary explore-btn">Explore quizzes →</button>
+                <button class="btn-outline create-btn">Create a quiz</button>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon-lg"><i class="fas fa-pen-alt"></i></div>
+                <h3>Create Quizzes</h3>
+                <p>Build comprehensive quizzes with multiple choice questions, custom categories, and detailed explanations.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-lg"><i class="fas fa-brain"></i></div>
+                <h3>Test Knowledge</h3>
+                <p>Challenge yourself with quizzes across various topics. Get instant feedback and track your progress.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-lg"><i class="fas fa-trophy"></i></div>
+                <h3>Share & Compete</h3>
+                <p>Share your quizzes with friends and compete for the highest scores. Build a community of learners.</p>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Quizzes Created</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Questions Answered</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">1K+</div>
+                <div class="stat-label">Active Users</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Categories</div>
+            </div>
+        </div>
+
+        <!-- Categories -->
+        <h2 class="section-title">Popular Categories</h2>
+        <div class="categories-grid">
+            <div class="category-item"><span>🧪</span> Science</div>
+            <div class="category-item"><span>📚</span> History</div>
+            <div class="category-item"><span>💻</span> Technology</div>
+            <div class="category-item"><span>⚽</span> Sports</div>
+            <div class="category-item"><span>🎨</span> Art</div>
+            <div class="category-item"><span>🎵</span> Music</div>
+        </div>
+
+        <!-- CTA Banner -->
+        <div class="cta-banner">
+            <h2>Ready to Get Started?</h2>
+            <p>Join thousands of learners and quiz creators in our community</p>
+            <button class="btn-white join-btn">Join for free →</button>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="logo footer-logo">QuizMaster</div>
+            <div class="copyright">© 2025 QuizMaster. All rights reserved.</div>
+            <div class="social-icons">
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-github"></i>
+                <i class="fab fa-linkedin-in"></i>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
